@@ -3,7 +3,6 @@ import image2 from "@assets/Shell pecten logo on refueling station-2_17595343149
 import image3 from "@assets/Shell pecten logo on refueling station-3_1759534314967.jpg";
 import image4 from "@assets/Shell pecten logo on refueling station-4_1759534314967.jpg";
 import image5 from "@assets/Shell pecten logo on refueling station-5_1759534314967.jpg";
-import image6 from "@assets/Shell pecten logo on refueling station_1759534314967.jpg";
 
 const images = [
   { src: image1, alt: "Shell gas station at dusk" },
@@ -11,7 +10,7 @@ const images = [
   { src: image3, alt: "Shell station exterior view" },
   { src: image4, alt: "Shell station canopy detail" },
   { src: image5, alt: "Shell branding on canopy" },
-  { src: image6, alt: "Shell logo illuminated" },
+  { src: image1, alt: "Shell station evening view" },
 ];
 
 export default function Gallery() {
