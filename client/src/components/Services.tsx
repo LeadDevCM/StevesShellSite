@@ -1,36 +1,36 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Fuel, ShoppingBag, Sparkles, Coffee, CreditCard, Clock } from "lucide-react";
+import { Fuel, Wrench, Timer, Flame, ShieldCheck, Users } from "lucide-react";
 
 const services = [
   {
+    icon: Wrench,
+    title: "Auto Repair",
+    description: "Expert mechanics providing honest and reliable car repairs for all makes and models",
+  },
+  {
+    icon: Timer,
+    title: "Tire Services",
+    description: "Complete tire services including installation, rotation, balancing, and repair",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Vehicle Inspections",
+    description: "Thorough vehicle safety inspections to keep you safe on the road",
+  },
+  {
+    icon: Flame,
+    title: "Propane",
+    description: "Propane refill and exchange services available",
+  },
+  {
     icon: Fuel,
-    title: "Premium Fuel",
-    description: "Shell V-Power NiTRO+ Premium Gasoline and regular unleaded fuel options",
+    title: "Quality Fuel",
+    description: "Shell premium and regular gasoline options",
   },
   {
-    icon: ShoppingBag,
-    title: "Convenience Store",
-    description: "Snacks, drinks, and everyday essentials for your journey",
-  },
-  {
-    icon: Sparkles,
-    title: "Clean Facilities",
-    description: "Well-maintained restrooms and spotless fueling area",
-  },
-  {
-    icon: Coffee,
-    title: "Fresh Coffee",
-    description: "Hot coffee and refreshments available all day",
-  },
-  {
-    icon: CreditCard,
-    title: "Easy Payment",
-    description: "Accept all major credit cards and Shell Fuel Rewards",
-  },
-  {
-    icon: Clock,
-    title: "Extended Hours",
-    description: "Open early to late for your convenience",
+    icon: Users,
+    title: "Family Service",
+    description: "Never upsell, just honest and fair service for locals and travelers alike",
   },
 ];
 

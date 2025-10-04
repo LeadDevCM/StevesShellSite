@@ -21,13 +21,13 @@ export default function Hero() {
           Welcome to Steve's Shell
         </h1>
         <p className="text-xl lg:text-2xl mb-8 max-w-3xl mx-auto text-white/95" data-testid="text-hero-subtitle">
-          Your trusted local gas station for quality fuel and friendly service
+          Small old school style shop with reputable mechanics - honest, fair, and friendly service
         </p>
         
         <div className="flex flex-wrap gap-4 justify-center items-center mb-8">
           <div className="flex items-center gap-2 text-lg">
             <MapPin className="w-5 h-5" />
-            <span data-testid="text-hero-location">Open Daily • Quality Service</span>
+            <span data-testid="text-hero-location">Cedar City, UT • Auto Repair & Gas</span>
           </div>
         </div>
 

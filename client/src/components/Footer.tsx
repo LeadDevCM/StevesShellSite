@@ -10,7 +10,7 @@ export default function Footer() {
               About Steve's Shell
             </h3>
             <p className="text-primary-foreground/90" data-testid="text-footer-about">
-              Your trusted local Shell gas station, serving the community with quality fuel and friendly service.
+              A small old school style shop with reputable mechanics. We never upsell, just honest and fair service for you and your family, whether you're a local or a traveler.
             </p>
           </div>
 
@@ -59,28 +59,24 @@ export default function Footer() {
               <li className="flex items-start gap-2">
                 <MapPin className="w-5 h-5 text-primary-foreground/90 mt-0.5 flex-shrink-0" />
                 <span className="text-primary-foreground/90" data-testid="text-footer-address">
-                  123 Main Street<br />Your City, ST 12345
+                  195 S Main St<br />Cedar City, UT 84720
                 </span>
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="w-5 h-5 text-primary-foreground/90 flex-shrink-0" />
                 <a 
-                  href="tel:+15551234567" 
+                  href="tel:+14355868164" 
                   className="text-primary-foreground/90 hover:text-primary-foreground transition-colors"
                   data-testid="link-footer-phone"
                 >
-                  (555) 123-4567
+                  (435) 586-8164
                 </a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-5 h-5 text-primary-foreground/90 flex-shrink-0" />
-                <a 
-                  href="mailto:info@stevesshell.com" 
-                  className="text-primary-foreground/90 hover:text-primary-foreground transition-colors"
-                  data-testid="link-footer-email"
-                >
-                  info@stevesshell.com
-                </a>
+                <span className="text-primary-foreground/90" data-testid="text-footer-email">
+                  Auto Repair • Tires • Inspections
+                </span>
               </li>
             </ul>
           </div>
