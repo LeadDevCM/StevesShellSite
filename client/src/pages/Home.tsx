@@ -1,6 +1,7 @@
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
+import Reviews from "@/components/Reviews";
 import VideoShowcase from "@/components/VideoShowcase";
 import Gallery from "@/components/Gallery";
 import Location from "@/components/Location";
@@ -12,6 +13,7 @@ export default function Home() {
       <Navigation />
       <Hero />
       <Services />
+      <Reviews />
       <VideoShowcase />
       <Gallery />
       <Location />
